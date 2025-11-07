@@ -2,9 +2,9 @@ global using System;
 global using System.Numerics;
 global using System.Runtime.CompilerServices;
 
-global using static GameMath.Shared;
+global using static GameMathLib.Shared;
 
-namespace GameMath;
+namespace GameMathLib;
 
 public static class Shared
 {

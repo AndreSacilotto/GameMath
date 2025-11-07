@@ -1,4 +1,4 @@
-﻿namespace GameMath;
+﻿namespace GameMathLib;
 
 public static partial class GameMath
 {

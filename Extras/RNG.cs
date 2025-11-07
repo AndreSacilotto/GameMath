@@ -1,4 +1,4 @@
-﻿namespace GameMath.Extras;
+﻿namespace GameMathLib.Extras;
 
 public class RNG
 {

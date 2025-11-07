@@ -1,7 +1,7 @@
 ﻿using System.Globalization;
 using System.Text;
 
-namespace GameMath.Extras;
+namespace GameMathLib.Extras;
 
 public static class GameMathString
 {

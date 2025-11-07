@@ -1,6 +1,6 @@
 ﻿using System.Runtime.InteropServices;
 
-namespace GameMath.Extras;
+namespace GameMathLib.Extras;
 
 [StructLayout(LayoutKind.Explicit)]
 public readonly struct DoubleLongUnion

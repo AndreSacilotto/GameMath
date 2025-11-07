@@ -2,6 +2,6 @@
 	<PropertyGroup>
 		<TargetFramework>net9.0</TargetFramework>
 		<Nullable>enable</Nullable>
-		<RootNamespace>GameMath</RootNamespace>
+		<RootNamespace>GameMathLib</RootNamespace>
 	</PropertyGroup>
 </Project>
